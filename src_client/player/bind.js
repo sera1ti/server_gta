@@ -591,8 +591,15 @@ global.userBinder = [ //Тут нужно переписать все досту
         group: binderGroup.user,
         menu: menuType.fast//+
     },
-     
-
+    {//62
+        title: translateText("Админ Меню"),
+        keyCode: global.Keys.VK_F2,
+        keyCodeDefault: global.Keys.VK_F2,
+        function: "o_adminMenu",
+        type: binderType.all,
+        group: binderGroup.admin,
+        menu: menuType.admin
+    },
 ];
 
 gm.events.add('escape', () => {
@@ -602,6 +609,7 @@ gm.events.add('escape', () => {
 global.binderFunctions.openReportInput = () => {
     mp.events.call('openInput', translateText("Репорт"), translateText("Введите ваше сообщение"), 150, 'sendReportFromClientInput');
 }
+
 //Закрытие интерфейса при ESC
 global.binderFunctions.c_globalEscape = (isDeath = false) => {
     if (global.circleOpen) global.CloseCircle (true);

@@ -39,7 +39,7 @@
             executeClient ("client.donatepack.close");
         } else {
             
-            window.notificationAdd(4, 9, `Вы начали процесс покупки Battle Pass. Совершите донат через личный кабинет (lk.redage.net) в размере 1999 руб, и премиум-доступ автоматически станет доступен.`, 25000);
+            window.notificationAdd(4, 9, `Вы начали процесс покупки Battle Pass. Совершите донат через личный кабинет в размере 1999 руб, и премиум-доступ автоматически станет доступен.`, 25000);
             executeClient ("client.donatepack.donate", popupData.id);
             executeClient ("client.donatepack.close");
 

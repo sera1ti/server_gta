@@ -91,7 +91,7 @@
 <div class="hudevo__playerinfo">
     <div class="box-flex mb-5">
         <div class="box-column align-end">
-            <div class="hudevo__playerinfo_link">RedAge.net</div>
+            <!-- <div class="hudevo__playerinfo_link">RedAge.</div> -->
             <div class="box-flex">
                 <div class="hudevo__playerinfo_online hudevo__elementparams paramsright">
                     <span class="hudevoicon-person"></span>#{serverPlayerId}
@@ -99,13 +99,13 @@
                 <div class="hudevo__playerinfo_name">{serverName}</div>
             </div>
         </div>
-        <div class="hudevo__playerinfo_logo {isRotate ? "transform" : ""}" on:click={()=> secretFunction()}>
+        <!-- <div class="hudevo__playerinfo_logo {isRotate ? "transform" : ""}" on:click={()=> secretFunction()}>
             <div class="hudevo__playerinfo_icon"></div>
-        </div>
+        </div> -->
     </div>
     <div class="box-flex mb-5">
         <div class="hudevo__playerinfo_money hudevo__elementparams paramsright">
-            <div class="box-flex" class:hudevo__playerinfo_hide={userData["changeMoney"] !== 0}>$ <div id="targetMoney">0</div></div>
+            <div class="box-flex" class:hudevo__playerinfo_hide={userData["changeMoney"] !== 0}>$<div id="targetMoney">0</div></div>
 
             {#if userData["changeMoney"] !== 0}
                 <div in:fly={{ x: (userData["changeMoney"] > 0 ? -5 : 5), duration: 250 }}
